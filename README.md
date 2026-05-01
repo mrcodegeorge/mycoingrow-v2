@@ -1,59 +1,85 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Coingrow: Behavioral Fintech OS (V2)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Coingrow Banner](https://raw.githubusercontent.com/mrcodegeorge/mycoingrow-v2/main/public/og-image.png)
 
-## About Laravel
+Coingrow is a high-fidelity, behavioral fintech operating system designed to automate wealth growth through "Smart Split" logic and goal-driven intelligence. Built with a premium dark-mode aesthetic, it provides a seamless bridge between daily spending and long-term financial security.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Key Features
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🧠 Smart Split Engine
+The core of Coingrow. Set custom allocation rules for every incoming deposit. Your money is automatically distributed across your goals (e.g., 20% to Rent, 10% to Travel, 70% to Main Wallet) the moment it hits your account.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 🎯 Goal Intelligence
+Professional goal tracking with real-time velocity analytics.
+- **Auto-Balance**: Our algorithm ensures your highest priority goals are funded first.
+- **Smart Lock**: Optional security feature to prevent withdrawals until a target date or amount is met.
+- **Lucide Iconography**: Professional, high-end visual representation of your financial buckets.
 
-## Learning Laravel
+### 💳 Real-time Paystack Integration
+Seamless deposit flow using the official Paystack Inline checkout. Supports Mobile Money and Card payments with automatic transaction reference tracking and ledger logging.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### ✨ Premium UX/UI
+- **Fintech OS Aesthetic**: A custom-crafted, dark-mode-first design with glassmorphism and smooth micro-animations.
+- **Animated Dashboards**: Real-time progress bars and interactive "bouncing" goal icons.
+- **Dynamic Onboarding**: An immersive, multi-step welcome experience for new users to master the OS instantly.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🛡️ Security & Reliability
+- **Encrypted Ledger**: Every kobo/pesewa is tracked with a robust transaction logging service.
+- **Server-Authoritative Logic**: All splits and withdrawals are validated backend-side to prevent tampering.
+- **Clean Architecture**: Built on Laravel 12, Vue 3, and Inertia.js for maximum performance and stability.
 
-## Laravel Sponsors
+## 🛠️ Technology Stack
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Backend**: Laravel 12 (PHP 8.2+)
+- **Frontend**: Vue.js 3 (Composition API)
+- **State/Routing**: Inertia.js
+- **Styling**: TailwindCSS 4.0
+- **Icons**: Lucide Vue Next
+- **Charts**: Chart.js
+- **Payments**: Paystack Inline JS
 
-### Premium Partners
+## 📦 Installation & Setup
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/mrcodegeorge/mycoingrow-v2.git
+   cd mycoingrow-v2
+   ```
 
-## Contributing
+2. **Install Dependencies**
+   ```bash
+   composer install
+   npm install
+   ```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+3. **Environment Setup**
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+   *Note: Ensure you add your `PAYSTACK_PUBLIC_KEY` and `VITE_PAYSTACK_PUBLIC_KEY` to the `.env` file.*
 
-## Code of Conduct
+4. **Run Migrations**
+   ```bash
+   php artisan migrate
+   ```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+5. **Start Development Servers**
+   ```bash
+   php artisan serve
+   npm run dev
+   ```
 
-## Security Vulnerabilities
+## 📈 Roadmap
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- [ ] **AI-Driven Forecasts**: Predicting goal completion dates based on historical deposit frequency.
+- [ ] **Recurring Deposits**: Scheduled smart splits from external bank accounts.
+- [ ] **Mobile Native App**: Porting the OS experience to iOS and Android using Capacitor.
 
-## License
+## 📄 License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The Coingrow Fintech OS is open-source software licensed under the [MIT license](LICENSE.md).
+
+---
+
+Built with ❤️ by [mrcodegeorge](https://github.com/mrcodegeorge)
